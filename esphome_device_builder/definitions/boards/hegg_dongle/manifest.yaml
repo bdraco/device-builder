@@ -75,5 +75,5 @@ source:
   type: esphome-devices
   remote_id: Hegg-Dongle
   upstream_url: https://github.com/esphome/devices.esphome.io/blob/main/src/docs/devices/Hegg-Dongle/index.md
-  upstream_revision: ba4bf13117180ea73f133f52529bf0003e4e788c
+  upstream_revision: 9fe7d5828bc738ce68ce04507b3d891de6ee2e56
   content_hash: 1552207cc5ecd8e3123ded4d7893b9923b9e85ffa1dac5c3a0c9210d5e7bfa59
